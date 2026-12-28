@@ -3,7 +3,7 @@
     "id": "1792233608981",
     "title": "©kiryoアプリ　厳選詰将棋①+ (2026/10/17)",
     "appTitle": "©kiryoアプリ　厳選詰将棋①+",
-    "clearUrl": "https://service-8830.ai.studio/complete?book=12",
+    "clearUrl": "https://service-8830.ai.studio/complete?book=13-1",
     "problems": [
       {
         "id": 1,
@@ -1596,7 +1596,7 @@
     "id": "1792233690415",
     "title": "©kiryoアプリ　厳選詰将棋②+ (2026/10/17)",
     "appTitle": "©kiryoアプリ　厳選詰将棋②+",
-    "clearUrl": "https://service-8830.ai.studio/complete?book=12-2",
+    "clearUrl": "https://service-8830.ai.studio/complete?book=13-2",
     "problems": [
       {
         "id": 1,
@@ -3214,7 +3214,7 @@
     "id": "1792235514716",
     "title": "©kiryoアプリ　ひと目の寄せ-詰将棋編①+ (2026/10/17)",
     "appTitle": "©kiryoアプリ　ひと目の寄せ-詰将棋編①+",
-    "clearUrl": "https://service-8830.ai.studio/complete?book=13",
+    "clearUrl": "https://service-8830.ai.studio/complete?book=13-3",
     "problems": [
       {
         "id": 1,
@@ -4805,7 +4805,7 @@
     "id": "1792233797164",
     "title": "©kiryoアプリ　ひと目の寄せ-詰将棋編②+ (2026/10/17)",
     "appTitle": "©kiryoアプリ　ひと目の寄せ-詰将棋編②+",
-    "clearUrl": "https://service-8830.ai.studio/complete?book=13-2",
+    "clearUrl": "https://service-8830.ai.studio/complete?book=13-4",
     "problems": [
       {
         "id": 31,
@@ -6216,7 +6216,7 @@
     "id": "1792233832225",
     "title": "©kiryoアプリ　ひと目の寄せ-詰将棋編③+ (2026/10/17)",
     "appTitle": "©kiryoアプリ　ひと目の寄せ-詰将棋編③+",
-    "clearUrl": "https://service-8830.ai.studio/complete?book=13-3",
+    "clearUrl": "https://service-8830.ai.studio/complete?book=13-5",
     "problems": [
       {
         "id": 51,
